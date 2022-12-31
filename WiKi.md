@@ -31,7 +31,7 @@ Processing is very similar with step 2. (`<filename>_blocks.txt` will be created
 You can play video now.   
 Run : `/blayer <filename> 3_play`
 
-#### THE VIDEO WILL BE ONLY VISIBLE TO THE PLAYER WHO USED THE COMMAND   
-#### (because it sends block change packets to player(client-side))
+> THE VIDEO WILL BE ONLY VISIBLE TO THE PLAYER WHO USED THE COMMAND   
+> (because it sends block change packets to player(client-side))
 
 The top left pixel of the frame is placed under the player.
