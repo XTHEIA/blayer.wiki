@@ -1,5 +1,3 @@
-## Usage
-
 ### 1. Place Video File
 
 Place video files(.mp4) in `<server>/plugins/Blayer/videos` folder.   
